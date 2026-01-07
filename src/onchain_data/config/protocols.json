@@ -1,0 +1,32 @@
+{
+  "curve": {
+    "name": "CurveFinance",
+    "contracts": [
+      "0xD533a949740bb3306d119CC777fa900bA034cd52"
+    ],
+    "flaggedMethods": [
+      "upgradeTo",
+      "transferOwnership",
+      "approve",
+      "transfer"
+    ],
+    "tvl": {
+      "symbol": "crv",
+      "source": "defillama",
+      "id": "curve",
+      "api": "https://api.llama.fi/protocols"
+    },
+    "whale": {
+      "provider": "coingecko",
+      "network": "eth",
+      "token_address": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+      "api_endpoint_root": "https://api.coingecko.com/api/v3"
+    },
+    "token_health": {
+      "provider": "coingecko",
+      "network": "eth",
+      "token_address": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+      "api_endpoint_root": "https://api.coingecko.com/api/v3"
+    }
+  }
+}
